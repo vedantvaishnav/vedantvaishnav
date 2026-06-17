@@ -1,5 +1,5 @@
 # 💫 About Me:
-Java Backend Developer (Beginner) with hands-on experience in Core Java, Servlets, JSP, Spring , Spring Boot, Data JPA, Spring MVC, Restful API, Spring Security and MySQL. Passionate about building web applications and improving problem-solving skills through DSA.<br>
+Python & Java Backend Developer with hands-on experience in Python, Django, Core Java, Servlets, JSP, Spring, Spring Boot, Spring MVC, Spring Data JPA, RESTful APIs, Spring Security, and MySQL. Passionate about building scalable web applications, backend systems, and solving real-world problems through Data Structures & Algorithms (DSA). Skilled in database design, API development, object-oriented programming, and modern web technologies. Continuously learning and exploring new technologies to build efficient and impactful software solutions.<br>
 
 
 ## 🌐 Socials:
